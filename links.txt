@@ -1,6 +1,8 @@
 http://hercules.app
 http://www.allaboutcookies.org
 https://2factor.in/CP
+https://4439340.fs1.hubspotusercontent-na1.net/hubfs/4439340/Reports/ERP%20Report/2025-ERP-Report-Panorama-Consulting.pdf
+https://4439340.fs1.hubspotusercontent-na1.net/hubfs/4439340/Reports/ERP%20Report/2026-erp-report-panorama-consulting-group.pdf
 https://acarp-edu.org/accounts-payable-automation-trends-2025
 https://advocacy.sba.gov/2025/09/24/new-advocacy-article-highlights-small-businesses-closing-the-ai-adoption-gap
 https://andersenlab.co.uk/blueprint/custom-software-development-costs-in-2026
@@ -45,6 +47,7 @@ https://developers.google.com/terms/api-services-user-data-policy
 https://developers.google.com/workspace/workspace-api-user-data-developer-policy
 https://dext.com/en/news/australian-smbs-sound-alarm-most-unpredictable-business-environment
 https://diginomica.com/familiar-story-integration-matters-when-scaling-agentic-adoption-not-dealing-will-lead-chaotic-dis
+https://docs.convex.dev/database/backup-restore
 https://docs.plivo.com/docs/messaging/api/message/send-a-message
 https://donaldleeservice.com
 https://dora.dev/capabilities/platform-engineering
@@ -68,6 +71,7 @@ https://github.com/thedaviddias/Front-End-Checklist
 https://github.com/thedaviddias/Front-End-Performance-Checklist
 https://go.partnerfleet.io/hubfs/state-of-saas-integrations-2024.pdf?hsLang=en
 https://go.partnerfleet.io/state-of-saas-integrations-2025
+https://godlan.com/manufacturing-erp-cost
 https://hash.onhercules.app
 https://havoc-motorcycles.com
 https://helixongroup.com
@@ -510,6 +514,7 @@ https://hercules.app/mcp-setup
 https://hercules.app/platform/billing/ai-credits
 https://hercules.app/platform/billing/cloud-credits
 https://hercules.app/pricing
+https://hercules.app/products
 https://hercules.app/resources
 https://hercules.app/resources/compare
 https://hercules.app/resources?page=2
@@ -594,6 +599,7 @@ https://search.google.com/search-console
 https://searchadvisor.naver.com
 https://sendersupport.olc.protection.outlook.com/snds
 https://shopify.engineering
+https://softwarepath.com/guides/2020-2026-erp-project-report
 https://soldoutentertainment.com
 https://status.hercules.app
 https://survey.stackoverflow.co/2025/ai
@@ -640,6 +646,8 @@ https://www.deloitte.com/global/en/services/consulting/perspectives/the-power-mu
 https://www.deloitte.com/nz/en/services/consulting/perspectives/generative-ai-in-enterprise-generating-a-new-future.html
 https://www.doss.com/resources/research/spreadsheet-error-costs-operations-thousands
 https://www.eff.org/privacybadger
+https://www.erpresearch.com/erp-implementation-statistics
+https://www.erpresearch.com/pricing/sap-s4-hana-private-cloud
 https://www.financialprofessionals.org/training-resources/resources/survey-research-economic-data/Details/afp-fpa-benchmarking-survey-report-technology
 https://www.fintechaustralia.org.au/community-news/gocardless-pursuing-payments-report-uncovers-the-silent-cashflow-killer-australian-smbs-losing-two-business-weeks-a-year-to-late-payments
 https://www.fivetran.com/blog/ai-takes-on-the-world-the-data-demand-explosion
@@ -652,6 +660,7 @@ https://www.gallup.com/workplace/712736/organizational-adoption-jumps-six-points
 https://www.gartner.com/en/data-analytics/topics/data-quality
 https://www.gartner.com/en/documents/5781515
 https://www.gartner.com/en/documents/7146430
+https://www.gartner.com/en/information-technology/insights/what-it-leaders-must-do-to-avoid-disappointing-erp-initiatives
 https://www.gartner.com/en/infrastructure-and-it-operations-leaders/topics/platform-engineering
 https://www.gartner.com/en/newsroom/press-releases/2021-06-10-gartner-says-the-majority-of-technology-products-and-services-will-be-built-by-professionals-outside-of-it-by-2024
 https://www.gartner.com/en/newsroom/press-releases/2021-11-10-gartner-says-cloud-will-be-the-centerpiece-of-new-digital-experiences
@@ -769,7 +778,9 @@ https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-
 https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-state-of-ai-2025
 https://www.merge.dev/sopi-2026
 https://www.mintlify.com?utm_campaign=poweredBy&utm_medium=referral&utm_source=zeus-0f6dadbf
+https://www.mordorintelligence.com/industry-reports/cloud-erp-market
 https://www.mordorintelligence.com/industry-reports/freelance-platforms-market
+https://www.mordorintelligence.com/industry-reports/north-america-enterprise-resource-planning-market
 https://www.mordorintelligence.com/industry-reports/software-development-market
 https://www.mordorintelligence.com/industry-reports/software-development-outsourcing-market
 https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pmi-pulse-of-the-profession-2024-report.pdf
@@ -780,6 +791,7 @@ https://www.pmi.org/learning/thought-leadership/pulse/pulse-of-the-profession-20
 https://www.port.io/state-of-internal-developer-portals-2024
 https://www.precedenceresearch.com/custom-software-development-market
 https://www.precedenceresearch.com/data-integration-market
+https://www.precedenceresearch.com/erp-software-market
 https://www.precedenceresearch.com/software-market
 https://www.prnewswire.com/news-releases/survey-it-and-engineering-teams-spend-40-of-their-time-building-and-maintaining-internal-tools-and-workflows-distracting-from-building-products-that-actually-drive-business-revenue-301733700.html
 https://www.prohance.ai/pdf/State-of-the-Shared-Services-and-Outsourcing-Industry-Global-Market-Report-2025.pdf
