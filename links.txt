@@ -8,6 +8,8 @@ https://advocacy.sba.gov/2025/09/24/new-advocacy-article-highlights-small-busine
 https://andersenlab.co.uk/blueprint/custom-software-development-costs-in-2026
 https://appstoreconnect.apple.com
 https://arxiv.org/abs/2302.06590
+https://arxiv.org/html/2510.00328v1
+https://arxiv.org/html/2605.24521v1
 https://assets.kpmg.com/content/dam/kpmgsites/sa/pdf/2025/accelerating-digital-transformation-with-ai-and-low-code.pdf.coredownload.inline.pdf
 https://bankingblog.accenture.com/how-banks-scale-generative-ai-for-growth
 https://base64.onhercules.app
@@ -83,9 +85,13 @@ https://hercules.app/?utm_source=blog&utm_medium=owned&utm_campaign=launch-week-
 https://hercules.app/?utm_source=blog&utm_medium=owned&utm_campaign=launch-week-2026-11&utm_content=seo
 https://hercules.app/abuse
 https://hercules.app/affiliates
+https://hercules.app/ai-app-builder-adoption-statistics
+https://hercules.app/back-office-automation-statistics
 https://hercules.app/blog
+https://hercules.app/blog/ai-adoption-statistics-construction-trades
 https://hercules.app/blog/ai-app-builder-adoption-statistics
 https://hercules.app/blog/ai-app-builder-adoption-statistics.md
+https://hercules.app/blog/ai-generated-code-security-statistics
 https://hercules.app/blog/app-development-agency-rates-project-costs-statistics
 https://hercules.app/blog/app-development-agency-rates-project-costs-statistics.md
 https://hercules.app/blog/app-development-timeline-statistics
@@ -122,6 +128,7 @@ https://hercules.app/blog/saas-sprawl-statistics
 https://hercules.app/blog/saas-subscription-waste-statistics
 https://hercules.app/blog/small-business-admin-time-statistics
 https://hercules.app/blog/small-business-admin-time-statistics.md
+https://hercules.app/blog/small-business-ai-adoption-statistics
 https://hercules.app/blog/small-business-developer-hiring-statistics
 https://hercules.app/blog/small-business-software-spending-statistics
 https://hercules.app/blog/software-development-outsourcing-statistics
@@ -134,15 +141,19 @@ https://hercules.app/blog/spreadsheet-error-data-risk-statistics
 https://hercules.app/blog/spreadsheet-usage-manual-workflow-statistics
 https://hercules.app/blog/spreadsheet-usage-manual-workflow-statistics.md
 https://hercules.app/blog/test-test
+https://hercules.app/blog/vibe-coding-statistics
+https://hercules.app/blog/vibe-coding-trends
 https://hercules.app/blog/welcome
 https://hercules.app/blog/workflow-automation-statistics-small-businesses
 https://hercules.app/blog?page=2
+https://hercules.app/blog?page=3
 https://hercules.app/blog?tag=Announcements
 https://hercules.app/blog?tag=Company
 https://hercules.app/blog?tag=Company&page=2
 https://hercules.app/blog?tag=Engineering
 https://hercules.app/blog?tag=Product
 https://hercules.app/blog?tag=Tutorials
+https://hercules.app/business-software-switching-statistics
 https://hercules.app/careers
 https://hercules.app/careers/ai-context-harness-engineer
 https://hercules.app/careers/ai-context-harness-product-manager
@@ -334,6 +345,7 @@ https://hercules.app/changelog/view-console-logs-in-preview
 https://hercules.app/changelog/view-function-usage
 https://hercules.app/changelog/visual-edit-tab
 https://hercules.app/changelog/wildcard-custom-domains
+https://hercules.app/citizen-developer-statistics
 https://hercules.app/customers
 https://hercules.app/customers/american-mortuary-equipment
 https://hercules.app/customers/atom-technology
@@ -494,6 +506,7 @@ https://hercules.app/hercules-vs-manus
 https://hercules.app/hercules-vs-retool
 https://hercules.app/hercules-vs-rippling-sites
 https://hercules.app/home
+https://hercules.app/internal-tool-development-statistics
 https://hercules.app/legal
 https://hercules.app/legal/acceptable-use-policy
 https://hercules.app/legal/affiliate-terms
@@ -510,6 +523,7 @@ https://hercules.app/legal/takedown-policy
 https://hercules.app/legal/terms
 https://hercules.app/legal/terms-of-service
 https://hercules.app/login
+https://hercules.app/manual-data-entry-cost-statistics
 https://hercules.app/mcp-setup
 https://hercules.app/platform/billing/ai-credits
 https://hercules.app/platform/billing/cloud-credits
@@ -541,6 +555,7 @@ https://hercules.app/skills/optimize-performance
 https://hercules.app/skills/privacy-audit
 https://hercules.app/skills/professional-ui
 https://hercules.app/skills/seo-optimization
+https://hercules.app/small-business-admin-time-statistics
 https://hercules.app/utilities
 https://hercules.app/utilities/base64-encoder-decoder
 https://hercules.app/utilities/color-converter
@@ -554,6 +569,7 @@ https://hercules.app/utilities/qr-code-generator
 https://hercules.app/utilities/regex-tester
 https://hercules.app/utilities/url-encoder-decoder
 https://hercules.app/utilities/uuid-generator
+https://hercules.app/workflow-automation-statistics-small-businesses
 https://hercules.discourse.group
 https://ieeexplore.ieee.org/document/11121676
 https://imjomat.onhercules.app
@@ -573,6 +589,7 @@ https://mxtoolbox.com/deliverability
 https://mxtoolbox.com/emailhealth
 https://mymortuarycooler.com
 https://news.linkedin.com/en-us/2026/LinkedIn-Research-Talent-2026
+https://newsletter.iimbaa.com/vibe-coding-promises-and-perils
 https://openrouter.ai/blog/insights
 https://optout.aboutads.info/?c=2&amp;lang=EN
 https://optout.aboutads.info/?c=2&lang=EN
@@ -629,6 +646,9 @@ https://www.adr.org
 https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed
 https://www.bcg.com/publications/2025/how-four-companies-use-ai-for-cost-transformation
 https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools
+https://www.bettercloud.com/monitor/2025-state-of-saas-trends
+https://www.bettercloud.com/monitor/the-2024-state-of-saasops-report
+https://www.bettercloud.com/monitor/the-2026-state-of-saas-report
 https://www.bing.com/webmasters
 https://www.bls.gov/emp/skills/computers-and-information-technology.htm
 https://www.bls.gov/emp/tables/fastest-declining-occupations.htm
@@ -656,6 +676,7 @@ https://www.forbes.com/sites/bryanrobinson/2025/04/27/freelancing-workers-are-di
 https://www.fortunebusinessinsights.com/integration-platform-as-a-service-ipaas-market-109835
 https://www.fortunebusinessinsights.com/low-code-development-platform-market-102972
 https://www.fortunebusinessinsights.com/no-code-ai-platform-market-110382
+https://www.freshworks.com/pressrelease/software-budgets-wasted-on-unnecessary-business-complexity-freshworks-survey-finds
 https://www.gallup.com/workplace/712736/organizational-adoption-jumps-six-points.aspx
 https://www.gartner.com/en/data-analytics/topics/data-quality
 https://www.gartner.com/en/documents/5781515
@@ -903,4 +924,10 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-func
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fwildcard-custom-domains&text=Wildcard+Custom+Domains
 https://x.com/useHercules
 https://x.com/usehercules
+https://zylo.com/2026-saas-management-index
 https://zylo.com/blog/build-vs-buy-software-pros-and-cons
+https://zylo.com/blog/contract-center
+https://zylo.com/blog/how-to-start-managing-saas
+https://zylo.com/blog/saas-renewal-best-practices
+https://zylo.com/blog/saas-statistics
+https://zylo.com/blog/track-employee-saas-usage
