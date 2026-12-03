@@ -754,9 +754,12 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmention-connectors-in-chat
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmove-an-app-to-another-region
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganization-usage-history
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganize-apps-into-folders
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganize-files-with-folders
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fotp-from-custom-domain
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpay-with-apple-pay-google-pay
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fper-environment-secrets
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpreview-links-in-chat
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-apps-to-hercules-subdomain
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-ios-apps-to-the-app-store
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpush-notifications
@@ -783,6 +786,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Ftranslate-apps-with-google-translate
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fupload-profile-images
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fversion-history-with-checkpoints
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-console-logs-in-preview
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-function-usage
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fwildcard-custom-domains
 https://www.mail-tester.com
@@ -891,9 +895,12 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-he
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmention-connectors-in-chat&text=Mention+Connectors+in+Chat
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmove-an-app-to-another-region&text=Move+an+App+to+Another+Region
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganization-usage-history&text=AI+Usage+History
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganize-apps-into-folders&text=Organize+Apps+into+Folders
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganize-files-with-folders&text=Organize+Files+with+Folders
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fotp-from-custom-domain&text=Send+OTP+From+Your+Own+Domain
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpay-with-apple-pay-google-pay&text=Apple+Pay+and+Google+Pay
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fper-environment-secrets&text=Scope+Secrets+by+Environment
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpreview-links-in-chat&text=Preview+Links+in+Chat
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-apps-to-hercules-subdomain&text=Publish+Apps+to+a+Hercules+Subdomain
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-ios-apps-to-the-app-store&text=Publish+iOS+Apps
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpush-notifications&text=Send+Push+Notifications
@@ -920,6 +927,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Ftoggle-ma
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Ftranslate-apps-with-google-translate&text=Better+Support+for+Google+Translate
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fupload-profile-images&text=Upload+Profile+Images
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fversion-history-with-checkpoints&text=Version+History+With+Checkpoints
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-console-logs-in-preview&text=View+Console+Logs+in+Preview
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-function-usage&text=View+Function+Usage
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fwildcard-custom-domains&text=Wildcard+Custom+Domains
 https://x.com/useHercules
