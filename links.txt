@@ -153,6 +153,7 @@ https://hercules.app/blog?tag=Company&page=2
 https://hercules.app/blog?tag=Engineering
 https://hercules.app/blog?tag=Product
 https://hercules.app/blog?tag=Tutorials
+https://hercules.app/business-software-integration-statistics
 https://hercules.app/business-software-switching-statistics
 https://hercules.app/careers
 https://hercules.app/careers/ai-context-harness-engineer
@@ -493,6 +494,7 @@ https://hercules.app/docs/platform/sso-saml
 https://hercules.app/docs/platform/teammates
 https://hercules.app/docs/platform/user-profile
 https://hercules.app/docs/welcome
+https://hercules.app/hercules-vs-airtable
 https://hercules.app/hercules-vs-bolt
 https://hercules.app/hercules-vs-bubble
 https://hercules.app/hercules-vs-chatgpt-sites
