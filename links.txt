@@ -714,6 +714,7 @@ https://www.linkedin.com/developers/apps
 https://www.linkedin.com/in/brendanfalk
 https://www.linkedin.com/in/grant-gurvis
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fadd-sms-sign-in
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fagent-screenshot-tool
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fanswer-agent-questions
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-integrations
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-settings-tab
@@ -736,9 +737,11 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fconfigure-sso-saml
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fcontrol-who-can-sign-up
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fcustom-branding-on-business
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fcustom-mail-from-for-email
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fcustom-redirect-uris
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdelete-your-organization
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdiagnose-custom-domains
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdiagnose-email-identities
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fduplicate-an-app
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Femail-and-password-sign-in
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fguided-checkout
@@ -754,6 +757,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching-the-app-builder
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-devices-and-oauth-apps
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-hercules-features-from-hercules-agent
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-organization-billing
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmention-connectors-in-chat
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmove-an-app-to-another-region
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganization-usage-history
@@ -764,7 +768,9 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fper-environment-secrets
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpreview-links-in-chat
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-apps-to-hercules-subdomain
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-from-the-agent
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-ios-apps-to-the-app-store
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpurchase-domains-in-hercules
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpush-notifications
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fquery-and-import-app-data
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Frecent-apps-screenshots
@@ -855,6 +861,7 @@ https://www.youtube.com/watch?v=zUs1cPGMR80
 https://x.com/brendanfal
 https://x.com/gurgrant
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fadd-sms-sign-in&text=Add+SMS+Sign-In
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fagent-screenshot-tool&text=Give+the+Agent+Screenshots
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fanswer-agent-questions&text=Answer+the+Agent%27s+Questions
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-integrations&text=App+Integrations
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-settings-tab&text=App+Settings
@@ -877,9 +884,11 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fconfigure
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fconfigure-sso-saml&text=Configure+SAML+SSO
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fcontrol-who-can-sign-up&text=Control+Who+Can+Sign+Up
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fcustom-branding-on-business&text=Custom+Auth+Portal+Branding
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fcustom-mail-from-for-email&text=Custom+MAIL+FROM+Domain
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fcustom-redirect-uris&text=Add+Custom+Auth+Redirect+URIs
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdelete-your-organization&text=Delete+Your+Organization
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdiagnose-custom-domains&text=DNS+Diagnostics
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdiagnose-email-identities&text=Diagnose+Hercules+Email+Setup+Issues
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fduplicate-an-app&text=Duplicate+an+App
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Femail-and-password-sign-in&text=Email+and+Password+Sign-In
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fguided-checkout&text=Checkout+Stays+on+Hercules
@@ -895,6 +904,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching-the-app-builder&text=Launching+Hercules
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-devices-and-oauth-apps&text=Manage+Devices+and+OAuth+Apps
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-hercules-features-from-hercules-agent&text=Manage+Hercules+Features+from+Chat
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-organization-billing&text=Manage+Organization+Billing
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmention-connectors-in-chat&text=Mention+Connectors+in+Chat
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmove-an-app-to-another-region&text=Move+an+App+to+Another+Region
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganization-usage-history&text=AI+Usage+History
@@ -905,7 +915,9 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpay-with-
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fper-environment-secrets&text=Scope+Secrets+by+Environment
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpreview-links-in-chat&text=Preview+Links+in+Chat
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-apps-to-hercules-subdomain&text=Publish+Apps+to+a+Hercules+Subdomain
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-from-the-agent&text=Publish+From+the+Agent
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpublish-ios-apps-to-the-app-store&text=Publish+iOS+Apps
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpurchase-domains-in-hercules&text=Purchase+Domains+in+Hercules
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpush-notifications&text=Send+Push+Notifications
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fquery-and-import-app-data&text=Query+and+Import+App+Data
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Frecent-apps-screenshots&text=App+Screenshots+in+Preview
