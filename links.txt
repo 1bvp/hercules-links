@@ -755,6 +755,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching-code-editor
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching-hercules-ai-gateway
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching-the-app-builder
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flinkedin-sign-in
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-devices-and-oauth-apps
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-hercules-features-from-hercules-agent
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-organization-billing
@@ -902,6 +903,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flatest-mc
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching-code-editor&text=Launching+the+Code+Editor
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching-hercules-ai-gateway&text=Launching+Hercules+AI+Gateway
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flaunching-the-app-builder&text=Launching+Hercules
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Flinkedin-sign-in&text=Sign+In+With+LinkedIn
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-devices-and-oauth-apps&text=Manage+Devices+and+OAuth+Apps
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-hercules-features-from-hercules-agent&text=Manage+Hercules+Features+from+Chat
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-organization-billing&text=Manage+Organization+Billing
