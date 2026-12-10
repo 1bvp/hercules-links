@@ -126,6 +126,7 @@ https://hercules.app/blog/manual-data-entry-cost-statistics.md
 https://hercules.app/blog/saas-pricing-trends-small-businesses
 https://hercules.app/blog/saas-sprawl-statistics
 https://hercules.app/blog/saas-subscription-waste-statistics
+https://hercules.app/blog/series-a
 https://hercules.app/blog/small-business-admin-time-statistics
 https://hercules.app/blog/small-business-admin-time-statistics.md
 https://hercules.app/blog/small-business-ai-adoption-statistics
@@ -760,6 +761,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-hercules-features-from-hercules-agent
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-organization-billing
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmention-connectors-in-chat
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmention-context-in-chat
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmove-an-app-to-another-region
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganization-usage-history
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganize-apps-into-folders
@@ -775,6 +777,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpush-notifications
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fquery-and-import-app-data
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Frecent-apps-screenshots
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fredesigned-cloud-usage-page
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Frename-env-vars-to-secrets
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fresume-agent-responses
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Freuse-email-domains
@@ -908,6 +911,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-de
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-hercules-features-from-hercules-agent&text=Manage+Hercules+Features+from+Chat
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmanage-organization-billing&text=Manage+Organization+Billing
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmention-connectors-in-chat&text=Mention+Connectors+in+Chat
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmention-context-in-chat&text=Mention+Context+in+Chat
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fmove-an-app-to-another-region&text=Move+an+App+to+Another+Region
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganization-usage-history&text=AI+Usage+History
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Forganize-apps-into-folders&text=Organize+Apps+into+Folders
@@ -923,6 +927,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpurchase-
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fpush-notifications&text=Send+Push+Notifications
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fquery-and-import-app-data&text=Query+and+Import+App+Data
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Frecent-apps-screenshots&text=App+Screenshots+in+Preview
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fredesigned-cloud-usage-page&text=Hercules+Cloud+Usage+Page+Redesign
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Frename-env-vars-to-secrets&text=Environment+Variables+Are+Now+Secrets
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fresume-agent-responses&text=Background+Agents
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Freuse-email-domains&text=Reuse+Email+Domains+Across+Apps
