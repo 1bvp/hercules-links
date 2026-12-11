@@ -83,9 +83,11 @@ https://hercules.app/?utm_source=blog&utm_medium=owned&utm_campaign=launch-week-
 https://hercules.app/?utm_source=blog&utm_medium=owned&utm_campaign=launch-week-2026-11&utm_content=memory
 https://hercules.app/?utm_source=blog&utm_medium=owned&utm_campaign=launch-week-2026-11&utm_content=security
 https://hercules.app/?utm_source=blog&utm_medium=owned&utm_campaign=launch-week-2026-11&utm_content=seo
+https://hercules.app/about
 https://hercules.app/abuse
 https://hercules.app/affiliates
 https://hercules.app/ai-app-builder-adoption-statistics
+https://hercules.app/ai-generated-code-security-statistics
 https://hercules.app/back-office-automation-statistics
 https://hercules.app/blog
 https://hercules.app/blog/ai-adoption-statistics-construction-trades
@@ -496,6 +498,8 @@ https://hercules.app/docs/platform/sso-saml
 https://hercules.app/docs/platform/teammates
 https://hercules.app/docs/platform/user-profile
 https://hercules.app/docs/welcome
+https://hercules.app/features/ai-credits
+https://hercules.app/features/security
 https://hercules.app/hercules-vs-airtable
 https://hercules.app/hercules-vs-bolt
 https://hercules.app/hercules-vs-bubble
@@ -862,6 +866,7 @@ https://www.youtube.com/watch?v=Nhnuwuor1Wg
 https://www.youtube.com/watch?v=OyCvo0HoZZ8
 https://www.youtube.com/watch?v=QXXuCWBVPss
 https://www.youtube.com/watch?v=zUs1cPGMR80
+https://x.com/BrendanFalk
 https://x.com/brendanfal
 https://x.com/gurgrant
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fadd-sms-sign-in&text=Add+SMS+Sign-In
