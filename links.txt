@@ -86,9 +86,11 @@ https://hercules.app/?utm_source=blog&utm_medium=owned&utm_campaign=launch-week-
 https://hercules.app/about
 https://hercules.app/abuse
 https://hercules.app/affiliates
+https://hercules.app/ai-agent-adoption-statistics-small-businesses
 https://hercules.app/ai-app-builder-adoption-statistics
 https://hercules.app/ai-generated-code-security-statistics
 https://hercules.app/back-office-automation-statistics
+https://hercules.app/best-ai-app-builder
 https://hercules.app/blog
 https://hercules.app/blog/ai-adoption-statistics-construction-trades
 https://hercules.app/blog/ai-app-builder-adoption-statistics
@@ -351,6 +353,7 @@ https://hercules.app/changelog/view-function-usage
 https://hercules.app/changelog/visual-edit-tab
 https://hercules.app/changelog/wildcard-custom-domains
 https://hercules.app/citizen-developer-statistics
+https://hercules.app/customer-self-service-statistics
 https://hercules.app/customers
 https://hercules.app/customers/american-mortuary-equipment
 https://hercules.app/customers/atom-technology
@@ -498,6 +501,7 @@ https://hercules.app/docs/platform/sso-saml
 https://hercules.app/docs/platform/teammates
 https://hercules.app/docs/platform/user-profile
 https://hercules.app/docs/welcome
+https://hercules.app/features/agents-in-apps
 https://hercules.app/features/ai-credits
 https://hercules.app/features/security
 https://hercules.app/hercules-vs-airtable
