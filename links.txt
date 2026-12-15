@@ -32,6 +32,7 @@ https://clutch.co/directory/mobile-application-developers/pricing
 https://color-converter.onhercules.app
 https://console.cloud.google.com
 https://console.cloud.google.com/iam-admin/serviceaccounts
+https://console.firebase.google.com
 https://console.plivo.com
 https://console.twilio.com
 https://cron-expression-builder.onhercules.app
@@ -440,8 +441,13 @@ https://hercules.app/docs/apps/export-data
 https://hercules.app/docs/apps/files-media-storage
 https://hercules.app/docs/apps/image-generation
 https://hercules.app/docs/apps/internationalization
+https://hercules.app/docs/apps/migrate/base44
+https://hercules.app/docs/apps/migrate/claude-code
 https://hercules.app/docs/apps/migrate/codex
+https://hercules.app/docs/apps/migrate/emergent
+https://hercules.app/docs/apps/migrate/lovable
 https://hercules.app/docs/apps/migrate/overview
+https://hercules.app/docs/apps/migrate/replit
 https://hercules.app/docs/apps/mobile/get-started
 https://hercules.app/docs/apps/mobile/publish-app-store
 https://hercules.app/docs/apps/mobile/store-requirements
