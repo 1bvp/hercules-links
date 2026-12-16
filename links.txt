@@ -218,10 +218,13 @@ https://hercules.app/changelog/add-environment-variables
 https://hercules.app/changelog/add-sms-sign-in
 https://hercules.app/changelog/agent-modes
 https://hercules.app/changelog/agent-screenshot-tool
+https://hercules.app/changelog/agents-in-apps
 https://hercules.app/changelog/all-apps-page
+https://hercules.app/changelog/analytics-without-cookies
 https://hercules.app/changelog/answer-agent-questions
 https://hercules.app/changelog/app-audits
 https://hercules.app/changelog/app-integrations
+https://hercules.app/changelog/app-integrations-for-every-app
 https://hercules.app/changelog/app-permissions-tab
 https://hercules.app/changelog/app-settings-tab
 https://hercules.app/changelog/approve-sensitive-agent-tool-calls
@@ -257,6 +260,7 @@ https://hercules.app/changelog/delete-your-organization
 https://hercules.app/changelog/development-environments
 https://hercules.app/changelog/diagnose-custom-domains
 https://hercules.app/changelog/diagnose-email-identities
+https://hercules.app/changelog/dictate-your-first-prompt
 https://hercules.app/changelog/disconnect-hercules-commerce-account
 https://hercules.app/changelog/download-database-exports
 https://hercules.app/changelog/duplicate-an-app
@@ -272,7 +276,10 @@ https://hercules.app/changelog/hercules-cloud
 https://hercules.app/changelog/hercules-documentation
 https://hercules.app/changelog/hercules-emails
 https://hercules.app/changelog/hercules-mcp-server
+https://hercules.app/changelog/hercules-memory
 https://hercules.app/changelog/hercules-on-chatgpt
+https://hercules.app/changelog/hercules-security
+https://hercules.app/changelog/hercules-seo
 https://hercules.app/changelog/hercules-utilities
 https://hercules.app/changelog/hide-the-hercules-badge
 https://hercules.app/changelog/hosting-metrics-dashboard
@@ -809,6 +816,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fguided-checkout
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-cloud
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-on-chatgpt
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-security
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhide-the-hercules-badge
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fimport-csv-into-your-database
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fimproved-app-switcher
@@ -855,6 +863,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fskills-marketplace
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsso-login
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fstore-data-in-canada-and-australia
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsummarize-long-chat-threads
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsupport-and-feedback-dialog
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Ftoggle-managed-dns
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Ftranslate-apps-with-google-translate
@@ -960,6 +969,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Femail-and
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fguided-checkout&text=Checkout+Stays+on+Hercules
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-cloud&text=Launching+Hercules+Cloud
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-on-chatgpt&text=Hercules+on+ChatGPT
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-security&text=Hercules+Security
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhide-the-hercules-badge&text=Hide+the+Hercules+Badge
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fimport-csv-into-your-database&text=Import+CSV+into+Your+Database
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fimproved-app-switcher&text=New+Platform+Layout
@@ -1006,6 +1016,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsingle-si
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fskills-marketplace&text=Skills+Marketplace
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsso-login&text=Sign+In+With+SSO
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fstore-data-in-canada-and-australia&text=Store+Data+in+Canada+and+Australia
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsummarize-long-chat-threads&text=Infinitely+Long+Chats
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsupport-and-feedback-dialog&text=Support+and+Feedback+Hub
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Ftoggle-managed-dns&text=Self-Manage+from+Purchased+Domains
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Ftranslate-apps-with-google-translate&text=Better+Support+for+Google+Translate
