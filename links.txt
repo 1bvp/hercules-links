@@ -786,6 +786,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fagent-screenshot-tool
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fanswer-agent-questions
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-integrations
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-integrations-for-every-app
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-settings-tab
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapprove-sensitive-agent-tool-calls
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fattach-files-in-chat
@@ -813,8 +814,10 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdiagnose-email-identities
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fduplicate-an-app
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Femail-and-password-sign-in
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fexpert-and-lite-models
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fguided-checkout
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-cloud
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-documentation
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-on-chatgpt
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-security
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhide-the-hercules-badge
@@ -856,6 +859,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsee-agent-thinking-steps
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsending-reputation
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fset-a-statement-descriptor
+https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fset-auth-portal-language
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fshift-click-file-selection
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fshowcase-tab
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsign-in-with-apple
@@ -939,6 +943,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fadd-sms-s
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fagent-screenshot-tool&text=Give+the+Agent+Screenshots
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fanswer-agent-questions&text=Answer+the+Agent%27s+Questions
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-integrations&text=App+Integrations
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-integrations-for-every-app&text=App+Integrations+for+Every+App
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapp-settings-tab&text=App+Settings
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fapprove-sensitive-agent-tool-calls&text=Approve+Sensitive+Agent+Tool+Calls
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fattach-files-in-chat&text=Attach+Large+Files+in+Chat
@@ -966,8 +971,10 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdiagnose-
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fdiagnose-email-identities&text=Diagnose+Hercules+Email+Setup+Issues
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fduplicate-an-app&text=Duplicate+an+App
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Femail-and-password-sign-in&text=Email+and+Password+Sign-In
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fexpert-and-lite-models&text=Expert+and+Lite+AI+Models
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fguided-checkout&text=Checkout+Stays+on+Hercules
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-cloud&text=Launching+Hercules+Cloud
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-documentation&text=Hercules+Docs
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-on-chatgpt&text=Hercules+on+ChatGPT
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhercules-security&text=Hercules+Security
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fhide-the-hercules-badge&text=Hide+the+Hercules+Badge
@@ -1009,6 +1016,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsearch-th
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsee-agent-thinking-steps&text=See+Agent+Thinking+Steps
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsending-reputation&text=Hercules+Email+Sending+Reputation
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fset-a-statement-descriptor&text=Set+a+Statement+Descriptor
+https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fset-auth-portal-language&text=Set+Auth+Portal+Language
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fshift-click-file-selection&text=Bulk+Select+Files
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fshowcase-tab&text=Hercules+Showcase
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fsign-in-with-apple&text=Sign+In+With+Apple
