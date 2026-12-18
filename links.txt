@@ -1,3 +1,4 @@
+http://customer.io
 http://hercules.app
 http://www.allaboutcookies.org
 https://2factor.in/CP
@@ -935,6 +936,7 @@ https://www.youtube.com/watch?v=16SqWeHLUUo
 https://www.youtube.com/watch?v=Nhnuwuor1Wg
 https://www.youtube.com/watch?v=OyCvo0HoZZ8
 https://www.youtube.com/watch?v=QXXuCWBVPss
+https://www.youtube.com/watch?v=ST_NmrBl6rM
 https://www.youtube.com/watch?v=zUs1cPGMR80
 https://x.com/BrendanFalk
 https://x.com/brendanfal
