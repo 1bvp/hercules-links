@@ -49,6 +49,7 @@ https://developers.cloudflare.com/ai/models
 https://developers.facebook.com/apps
 https://developers.google.com/terms/api-services-user-data-policy
 https://developers.google.com/workspace/workspace-api-user-data-developer-policy
+https://developers.openai.com/api/docs/deprecations
 https://dext.com/en/news/australian-smbs-sound-alarm-most-unpredictable-business-environment
 https://diginomica.com/familiar-story-integration-matters-when-scaling-agentic-adoption-not-dealing-will-lead-chaotic-dis
 https://docs.convex.dev/database/backup-restore
