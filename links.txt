@@ -6,14 +6,20 @@ https://4439340.fs1.hubspotusercontent-na1.net/hubfs/4439340/Reports/ERP%20Repor
 https://4439340.fs1.hubspotusercontent-na1.net/hubfs/4439340/Reports/ERP%20Report/2026-erp-report-panorama-consulting-group.pdf
 https://acarp-edu.org/accounts-payable-automation-trends-2025
 https://advocacy.sba.gov/2025/09/24/new-advocacy-article-highlights-small-businesses-closing-the-ai-adoption-gap
+https://airtable.com/pricing
 https://andersenlab.co.uk/blueprint/custom-software-development-costs-in-2026
 https://appstoreconnect.apple.com
 https://arxiv.org/abs/2302.06590
+https://arxiv.org/abs/2510.26103
+https://arxiv.org/abs/2607.12428
 https://arxiv.org/html/2510.00328v1
 https://arxiv.org/html/2605.24521v1
 https://assets.kpmg.com/content/dam/kpmgsites/sa/pdf/2025/accelerating-digital-transformation-with-ai-and-low-code.pdf.coredownload.inline.pdf
 https://bankingblog.accenture.com/how-banks-scale-generative-ai-for-growth
 https://base64.onhercules.app
+https://baserow.io/pricing
+https://baserow.io/user-docs/permissions-overview
+https://baserow.io/user-docs/set-permission-level
 https://blog.cloudflare.com
 https://blog.jetbrains.com/research/2025/10/state-of-developer-ecosystem-2025
 https://blog.jetbrains.com/research/2026/04/which-ai-coding-tools-do-developers-actually-use-at-work
@@ -54,6 +60,9 @@ https://dext.com/en/news/australian-smbs-sound-alarm-most-unpredictable-business
 https://diginomica.com/familiar-story-integration-matters-when-scaling-agentic-adoption-not-dealing-will-lead-chaotic-dis
 https://docs.convex.dev/database/backup-restore
 https://docs.plivo.com/docs/messaging/api/message/send-a-message
+https://docs.softr.io/admin/plans-and-billing
+https://docs.softr.io/apps/user-groups
+https://docs.softr.io/databases/limits
 https://donaldleeservice.com
 https://dora.dev/capabilities/platform-engineering
 https://easydmarc.com/tools/spf-lookup
@@ -91,7 +100,9 @@ https://hercules.app/abuse
 https://hercules.app/affiliates
 https://hercules.app/ai-agent-adoption-statistics-small-businesses
 https://hercules.app/ai-app-builder-adoption-statistics
+https://hercules.app/ai-for-construction-operations
 https://hercules.app/ai-generated-code-security-statistics
+https://hercules.app/app-development-timeline-statistics
 https://hercules.app/back-office-automation-statistics
 https://hercules.app/best-ai-app-builder
 https://hercules.app/blog
@@ -99,6 +110,7 @@ https://hercules.app/blog/ai-adoption-statistics-construction-trades
 https://hercules.app/blog/ai-app-builder-adoption-statistics
 https://hercules.app/blog/ai-app-builder-adoption-statistics.md
 https://hercules.app/blog/ai-generated-code-security-statistics
+https://hercules.app/blog/airtable-alternatives
 https://hercules.app/blog/app-development-agency-rates-project-costs-statistics
 https://hercules.app/blog/app-development-agency-rates-project-costs-statistics.md
 https://hercules.app/blog/app-development-timeline-statistics
@@ -106,6 +118,7 @@ https://hercules.app/blog/app-integrations
 https://hercules.app/blog/app-integrations.md
 https://hercules.app/blog/authors/brendan
 https://hercules.app/blog/authors/grant
+https://hercules.app/blog/authors/panzer
 https://hercules.app/blog/back-office-automation-statistics
 https://hercules.app/blog/back-office-automation-statistics.md
 https://hercules.app/blog/build-vs-buy-software-statistics
@@ -114,10 +127,13 @@ https://hercules.app/blog/business-software-integration-statistics
 https://hercules.app/blog/business-software-integration-statistics.md
 https://hercules.app/blog/business-software-switching-statistics
 https://hercules.app/blog/citizen-developer-statistics
+https://hercules.app/blog/cmms-software
 https://hercules.app/blog/custom-software-development-cost-statistics
 https://hercules.app/blog/erp-implementation-cost-statistics
+https://hercules.app/blog/fleet-management-software
 https://hercules.app/blog/freelance-marketplace-statistics
 https://hercules.app/blog/freelance-marketplace-statistics.md
+https://hercules.app/blog/gohighlevel-alternatives
 https://hercules.app/blog/hercules-agents
 https://hercules.app/blog/hercules-agents.md
 https://hercules.app/blog/hercules-memory
@@ -130,6 +146,7 @@ https://hercules.app/blog/internal-tool-development-statistics
 https://hercules.app/blog/internal-tool-development-statistics.md
 https://hercules.app/blog/manual-data-entry-cost-statistics
 https://hercules.app/blog/manual-data-entry-cost-statistics.md
+https://hercules.app/blog/netsuite-alternatives
 https://hercules.app/blog/saas-pricing-trends-small-businesses
 https://hercules.app/blog/saas-sprawl-statistics
 https://hercules.app/blog/saas-subscription-waste-statistics
@@ -366,6 +383,8 @@ https://hercules.app/changelog/view-function-usage
 https://hercules.app/changelog/visual-edit-tab
 https://hercules.app/changelog/wildcard-custom-domains
 https://hercules.app/citizen-developer-statistics
+https://hercules.app/construction-management-software-for-contractors
+https://hercules.app/custom-business-software-statistics
 https://hercules.app/customer-self-service-statistics
 https://hercules.app/customers
 https://hercules.app/customers/american-mortuary-equipment
@@ -605,6 +624,7 @@ https://hercules.app/products/agents
 https://hercules.app/products/app-builder
 https://hercules.app/resources
 https://hercules.app/resources/compare
+https://hercules.app/resources/statistics
 https://hercules.app/resources?page=2
 https://hercules.app/resources?topic=ai-app-builders
 https://hercules.app/resources?topic=automation
@@ -612,6 +632,7 @@ https://hercules.app/resources?topic=internal-tools
 https://hercules.app/resources?topic=small-business
 https://hercules.app/resources?type=comparison
 https://hercules.app/resources?type=statistics
+https://hercules.app/saas-data-breach-statistics
 https://hercules.app/signup
 https://hercules.app/skills
 https://hercules.app/skills/accessible-design
@@ -630,6 +651,8 @@ https://hercules.app/skills/privacy-audit
 https://hercules.app/skills/professional-ui
 https://hercules.app/skills/seo-optimization
 https://hercules.app/small-business-admin-time-statistics
+https://hercules.app/software-vendor-lock-in-statistics
+https://hercules.app/software-vendor-shutdown-statistics
 https://hercules.app/utilities
 https://hercules.app/utilities/base64-encoder-decoder
 https://hercules.app/utilities/color-converter
@@ -652,6 +675,7 @@ https://insider.crossbeam.com/entry/why-every-partnership-leader-should-care-abo
 https://json-formatter.onhercules.app
 https://jwt-decoder-encoder.onhercules.app
 https://kingdomconstructiontexas.com
+https://link.springer.com/article/10.1007/s10664-026-10812-8
 https://lorem-ipsum-generator.onhercules.app
 https://market.us/report/software-development-outsourcing-market
 https://martijnhols.nl/blog/everything-about-google-translate-crashing-react
@@ -686,6 +710,7 @@ https://ramp.com/data
 https://regex-tester.onhercules.app
 https://resources.asana.com/BusinessInsider-AoW-Report.html
 https://safebrowsing.google.com/safebrowsing/report_error
+https://salt.security/press-releases/new-research-reveals-9-in-10-security-leaders-concerned-about-ai-generated-code-risks
 https://search.google.com/search-console
 https://searchadvisor.naver.com
 https://sendersupport.olc.protection.outlook.com/snds
@@ -693,6 +718,13 @@ https://shopify.engineering
 https://softwarepath.com/guides/2020-2026-erp-project-report
 https://soldoutentertainment.com
 https://status.hercules.app
+https://support.airtable.com/articles/1636857517-how-airtable-collaborators-impact-billing
+https://support.airtable.com/articles/2277136852-airtable-plans-overview
+https://support.airtable.com/articles/3669392397-getting-started-with-airtable-automations
+https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views
+https://support.airtable.com/articles/5415076460-using-airtable-portals-for-external-collaborators
+https://support.airtable.com/articles/7403739720-creating-and-managing-airtable-bases
+https://support.airtable.com/articles/9412806945-importing-third-party-data-into-airtable
 https://survey.stackoverflow.co/2025/ai
 https://survey.stackoverflow.co/2025/developers
 https://survey.stackoverflow.co/2026/ai/data
@@ -717,6 +749,7 @@ https://uuid-tool.onhercules.app
 https://web.archive.org/web/20230830172015/https://fig.io
 https://webmaster.yandex.com
 https://www.adr.org
+https://www.aikido.dev/reports/2026-state-of-ai-in-security-development
 https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed
 https://www.bcg.com/publications/2025/how-four-companies-use-ai-for-cost-transformation
 https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools
@@ -764,6 +797,9 @@ https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-4
 https://www.gartner.com/en/newsroom/press-releases/2025-09-30-gartner-survey-finds-just-15-percent-of-it-application-leaders-are-considering-piloting-or-deploying-fully-autonomous-ai-agents
 https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-worldwide-ai-spending-to-grow-49-point-5-percent-in-2026
 https://www.ghostery.com
+https://www.glideapps.com/docs/classic/essentials/security-and-user-data/roles
+https://www.glideapps.com/docs/classic/reference/account/usage
+https://www.glideapps.com/pricing
 https://www.gmass.co/analyze
 https://www.gmass.co/inbox
 https://www.goodfirms.co/resources/custom-software-development-cost-survey
@@ -882,6 +918,7 @@ https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-console-logs-in-preview
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-function-usage
 https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fwildcard-custom-domains
+https://www.linuxfoundation.org/hubfs/Research%20Reports/State%20of%20AI%20Impact%20on%20Software%20Security%20and%20Cybersecurity%202026.pdf
 https://www.mail-tester.com
 https://www.mailgenius.com
 https://www.marketresearchfuture.com/reports/freelance-platforms-market-41175
@@ -934,7 +971,9 @@ https://www.upwork.com/research/research-future-workforce-index-2026
 https://www.uschamber.com/co/good-company/launch-pad/execs-on-ai-solutions
 https://www.uschamber.com/technology/2026-empowering-small-business-report
 https://www.uschamber.com/technology/empowering-small-business-the-impact-of-technology-on-u-s-small-business
+https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen
 https://www.useparagon.com/state-of-integrations-2026
+https://www.veracode.com/blog/fall-2026-genai-code-security
 https://www.veracode.com/blog/spring-2026-genai-code-security
 https://www.verizon.com/about/news/small-business-survey
 https://www.youtube.com/watch?v=16SqWeHLUUo
@@ -1044,6 +1083,7 @@ https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fversion-h
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-console-logs-in-preview&text=View+Console+Logs+in+Preview
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fview-function-usage&text=View+Function+Usage
 https://x.com/intent/post?url=https%3A%2F%2Fhercules.app%2Fchangelog%2Fwildcard-custom-domains&text=Wildcard+Custom+Domains
+https://x.com/panzer
 https://x.com/useHercules
 https://x.com/usehercules
 https://zylo.com/2026-saas-management-index
