@@ -53,9 +53,12 @@ https://developer.apple.com/xcode
 https://developer.vonage.com/en/api/sms
 https://developers.cloudflare.com/ai/models
 https://developers.facebook.com/apps
+https://developers.geotab.com/myGeotab/apiReference/methods/GetFeed
 https://developers.google.com/terms/api-services-user-data-policy
 https://developers.google.com/workspace/workspace-api-user-data-developer-policy
 https://developers.openai.com/api/docs/deprecations
+https://developers.samsara.com/docs/digital-vehicle-inspection-reports
+https://developers.samsara.com/docs/webhooks
 https://dext.com/en/news/australian-smbs-sound-alarm-most-unpredictable-business-environment
 https://diginomica.com/familiar-story-integration-matters-when-scaling-agentic-adoption-not-dealing-will-lead-chaotic-dis
 https://docs.convex.dev/database/backup-restore
@@ -66,7 +69,11 @@ https://docs.softr.io/databases/limits
 https://donaldleeservice.com
 https://dora.dev/capabilities/platform-engineering
 https://easydmarc.com/tools/spf-lookup
+https://ecfr.io/Title-49/Section-395.22
+https://ecfr.io/Title-49/Section-395.8
+https://ecfr.io/Title-49/Section-396.3
 https://ecommercenews.com.au/story/late-payments-push-australian-small-firms-into-debt
+https://eld.fmcsa.dot.gov/FAQ/ShowAll
 https://entra.microsoft.com
 https://erp.intuit.com/blog/research/business-solutions-survey-2024
 https://evy.so/facts/small-business-owner-hours
@@ -410,6 +417,7 @@ https://hercules.app/dashboard/connectors
 https://hercules.app/dashboard/skills
 https://hercules.app/dashboard?settings=organization-billing%2Fai-usage
 https://hercules.app/dashboard?settings=organization-billing%2Fplans
+https://hercules.app/dispatch-software-for-trucking
 https://hercules.app/docs
 https://hercules.app/docs/agents/agents-in-apps
 https://hercules.app/docs/agents/analytics
@@ -633,6 +641,8 @@ https://hercules.app/resources?topic=small-business
 https://hercules.app/resources?type=comparison
 https://hercules.app/resources?type=statistics
 https://hercules.app/saas-data-breach-statistics
+https://hercules.app/samsara-alternatives-fleet-dispatch-maintenance
+https://hercules.app/samsara-pricing-fleet-management-costs
 https://hercules.app/signup
 https://hercules.app/skills
 https://hercules.app/skills/accessible-design
@@ -674,6 +684,7 @@ https://info.flexera.com/CM-REPORT-State-of-the-Cloud
 https://insider.crossbeam.com/entry/why-every-partnership-leader-should-care-about-net-revenue-retention-especially-in-a-market-downturn
 https://json-formatter.onhercules.app
 https://jwt-decoder-encoder.onhercules.app
+https://kb.samsara.com/hc/en-us/articles/360051430351-Samsara-for-Small-Business-FAQ
 https://kingdomconstructiontexas.com
 https://link.springer.com/article/10.1007/s10664-026-10812-8
 https://lorem-ipsum-generator.onhercules.app
@@ -709,6 +720,7 @@ https://quickbooks.intuit.com/r/small-business-data/small-business-insights
 https://ramp.com/data
 https://regex-tester.onhercules.app
 https://resources.asana.com/BusinessInsider-AoW-Report.html
+https://reveal-help.verizonconnect.com/hc/en-us/articles/17190169888787-FAQ-Contracts-and-cancellations
 https://safebrowsing.google.com/safebrowsing/report_error
 https://salt.security/press-releases/new-research-reveals-9-in-10-security-leaders-concerned-about-ai-generated-code-risks
 https://search.google.com/search-console
@@ -778,6 +790,9 @@ https://www.erpresearch.com/pricing/sap-s4-hana-private-cloud
 https://www.financialprofessionals.org/training-resources/resources/survey-research-economic-data/Details/afp-fpa-benchmarking-survey-report-technology
 https://www.fintechaustralia.org.au/community-news/gocardless-pursuing-payments-report-uncovers-the-silent-cashflow-killer-australian-smbs-losing-two-business-weeks-a-year-to-late-payments
 https://www.fivetran.com/blog/ai-takes-on-the-world-the-data-demand-explosion
+https://www.fleetio.com/features
+https://www.fleetio.com/pricing
+https://www.fleetio.com/solutions/integrations
 https://www.flexera.com/about-us/press-center/flexera-finds-cloud-value-is-rising-while-ai-waste-grows
 https://www.forbes.com/sites/bryanrobinson/2025/04/27/freelancing-workers-are-ditching-9-to-5-jobs-to-earn-15-trillion
 https://www.fortunebusinessinsights.com/integration-platform-as-a-service-ipaas-market-109835
@@ -796,6 +811,7 @@ https://www.gartner.com/en/newsroom/press-releases/2024-10-22-gartner-survey-rev
 https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025
 https://www.gartner.com/en/newsroom/press-releases/2025-09-30-gartner-survey-finds-just-15-percent-of-it-application-leaders-are-considering-piloting-or-deploying-fully-autonomous-ai-agents
 https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-worldwide-ai-spending-to-grow-49-point-5-percent-in-2026
+https://www.geotab.com/software-packages
 https://www.ghostery.com
 https://www.glideapps.com/docs/classic/essentials/security-and-user-data/roles
 https://www.glideapps.com/docs/classic/reference/account/usage
@@ -956,6 +972,8 @@ https://www.pwc.com/us/en/leadership-center/library/election-insights-2024-cfo.h
 https://www.rtinsights.com/why-legacy-data-stacks-are-failing-in-the-age-of-ai
 https://www.salary.com/research/salary/hiring/freelance-web-developer-salary
 https://www.salesforce.com/in/news/stories/connectivity-report-announcement-2026
+https://www.samsara.com/legal/platform-terms-of-service
+https://www.samsara.com/products/telematics
 https://www.sec.gov/Archives/edgar/data/1627475/000162747526000012/upwk-20251231.htm
 https://www.sec.gov/Archives/edgar/data/1762301/000117891326000858/zk2634486.htm
 https://www.shrm.org/in/executive-network/insights/state-of-ai-hr-2026-5-critical-insights-chros
@@ -976,11 +994,18 @@ https://www.useparagon.com/state-of-integrations-2026
 https://www.veracode.com/blog/fall-2026-genai-code-security
 https://www.veracode.com/blog/spring-2026-genai-code-security
 https://www.verizon.com/about/news/small-business-survey
+https://www.verizonconnect.com
+https://www.verizonconnect.com/gps-vehicle-tracking-system
+https://www.youtube.com/watch?v=-cY6TnvhcdA
 https://www.youtube.com/watch?v=16SqWeHLUUo
+https://www.youtube.com/watch?v=Dpct9ZODLRk
 https://www.youtube.com/watch?v=Nhnuwuor1Wg
 https://www.youtube.com/watch?v=OyCvo0HoZZ8
 https://www.youtube.com/watch?v=QXXuCWBVPss
 https://www.youtube.com/watch?v=ST_NmrBl6rM
+https://www.youtube.com/watch?v=cEICmhsV6G8
+https://www.youtube.com/watch?v=kqX32pI0gK4
+https://www.youtube.com/watch?v=xU0o3r8SE8Q
 https://www.youtube.com/watch?v=zUs1cPGMR80
 https://x.com/BrendanFalk
 https://x.com/brendanfal
