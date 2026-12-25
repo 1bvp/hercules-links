@@ -29,6 +29,7 @@ https://blog.cloudflare.com
 https://blog.jetbrains.com/research/2025/10/state-of-developer-ecosystem-2025
 https://blog.jetbrains.com/research/2026/04/which-ai-coding-tools-do-developers-actually-use-at-work
 https://blogs.mulesoft.com/agentic-perspectives/connectivity-benchmark-report
+https://bolt.new/pricing
 https://browser-compat.turnstile.workers.dev
 https://bubble.io/for-enterprise
 https://bubble.io/pricing
@@ -37,6 +38,7 @@ https://buildertrend.com/pricing
 https://buildertrend.com/product-overview
 https://buildertrend.com/project-management
 https://carta.com/data
+https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf
 https://cdn1-public.infotech.com/agile/CHAOSReport2015-Final.pdf
 https://chatgpt.com
 https://chatgpt.com/apps
@@ -73,6 +75,7 @@ https://developers.samsara.com/docs/digital-vehicle-inspection-reports
 https://developers.samsara.com/docs/webhooks
 https://dext.com/en/news/australian-smbs-sound-alarm-most-unpredictable-business-environment
 https://diginomica.com/familiar-story-integration-matters-when-scaling-agentic-adoption-not-dealing-will-lead-chaotic-dis
+https://digitalgovernmenthub.org/wp-content/uploads/2022/07/federal-field-guide-4dccc06e01cd56773eb140ff6e6b2805cc517a460d6bff6689e7edd0ef349598.pdf
 https://docs.base44.com/Setting-up-your-app/Setting-up-SSO
 https://docs.base44.com/Setting-up-your-app/setting-up-wix-payments
 https://docs.base44.com/developers/backend/overview/features
@@ -86,15 +89,27 @@ https://docs.lovable.dev/features/collaboration
 https://docs.lovable.dev/features/database-access
 https://docs.lovable.dev/features/payments
 https://docs.lovable.dev/features/saml-sso
+https://docs.lovable.dev/integrations/google-workspace
+https://docs.lovable.dev/integrations/microsoft
 https://docs.lovable.dev/integrations/supabase
 https://docs.lovable.dev/introduction/subscription-plans
 https://docs.lovable.dev/introduction/support-policy
 https://docs.lovable.dev/introduction/welcome
+https://docs.lovable.dev/tips-tricks/security-best-practices
+https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_0304103113.html
+https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_3831567542.html
+https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_4328435538.html
+https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_4702622163.html
+https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_N2824008.html
+https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N266701.html
 https://docs.plivo.com/docs/messaging/api/message/send-a-message
 https://docs.retool.com/data-sources/guides/integrations/api
+https://docs.softr.io/add-and-manage-users/single-sign-on-overview
 https://docs.softr.io/admin/plans-and-billing
 https://docs.softr.io/apps/user-groups
+https://docs.softr.io/core-concepts-overview/user-groups--permissions
 https://docs.softr.io/databases/limits
+https://docs.softr.io/workflows/integrations/gmail
 https://donaldleeservice.com
 https://dora.dev/capabilities/platform-engineering
 https://easydmarc.com/tools/spf-lookup
@@ -130,6 +145,12 @@ https://havoc-motorcycles.com
 https://helixongroup.com
 https://help.activecampaign.com/hc/en-us/articles/115000364264-What-happens-when-I-reach-my-contact-limit
 https://help.activecampaign.com/hc/en-us/articles/221324527-How-does-contact-management-work-in-ActiveCampaign
+https://help.core.cin7.com/hc/en-us/articles/9034480522511-Backorders-and-Split-Orders
+https://help.core.cin7.com/hc/en-us/articles/9034481322639-Dropshipping
+https://help.core.cin7.com/hc/en-us/articles/9034481552783-Getting-started-with-Cin7-Core
+https://help.core.cin7.com/hc/en-us/articles/9034527448591-Connect-Cin7-Core-and-QuickBooks-Online
+https://help.core.cin7.com/hc/en-us/articles/9034527490063-QuickBooks-Online-integration
+https://help.core.cin7.com/hc/en-us/articles/9034570508687-Using-the-Cin7-Core-Warehouse-Management-System-WMS
 https://help.getjobber.com/en/articles/add-marketing-tools-to-your-jobber-plan-subscription
 https://help.getjobber.com/en/articles/campaigns-marketing-tools
 https://help.getjobber.com/en/articles/crew-scheduling
@@ -171,6 +192,7 @@ https://hercules.app/best-ai-app-builder-for-construction
 https://hercules.app/best-ai-app-builder-for-crm
 https://hercules.app/best-ai-app-builder-for-erp
 https://hercules.app/best-ai-app-builder-for-real-estate
+https://hercules.app/best-inventory-management-software
 https://hercules.app/blog
 https://hercules.app/blog/ai-adoption-statistics-construction-trades
 https://hercules.app/blog/ai-app-builder-adoption-statistics
@@ -607,6 +629,7 @@ https://hercules.app/docs/platform/sso-saml
 https://hercules.app/docs/platform/teammates
 https://hercules.app/docs/platform/user-profile
 https://hercules.app/docs/welcome
+https://hercules.app/erp-for-small-business
 https://hercules.app/features/agent-evaluations
 https://hercules.app/features/agent-modes
 https://hercules.app/features/agents-in-apps
@@ -748,6 +771,7 @@ https://hercules.app/utilities/regex-tester
 https://hercules.app/utilities/url-encoder-decoder
 https://hercules.app/utilities/uuid-generator
 https://hercules.app/vendor-management-software
+https://hercules.app/what-is-a-warehouse-management-system
 https://hercules.app/workflow-automation-statistics-small-businesses
 https://hercules.discourse.group
 https://ieeexplore.ieee.org/document/11121676
@@ -759,6 +783,10 @@ https://jwt-decoder-encoder.onhercules.app
 https://kb.samsara.com/hc/en-us/articles/360051430351-Samsara-for-Small-Business-FAQ
 https://keap.com/pricing
 https://kingdomconstructiontexas.com
+https://learn.microsoft.com/en-us/dynamics365/business-central/design-details-warehouse-overview
+https://learn.microsoft.com/en-us/dynamics365/business-central/finance
+https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-count-inventory-with-documents
+https://learn.microsoft.com/en-us/dynamics365/business-central/sales-manage-sales
 https://learn.microsoft.com/en-us/microsoft-copilot-studio/apps-experience/apps-overview
 https://learn.microsoft.com/en-us/power-apps/developer/code-apps/overview
 https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/model-driven-app-overview
@@ -766,6 +794,7 @@ https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps
 https://link.springer.com/article/10.1007/s10664-026-10812-8
 https://lorem-ipsum-generator.onhercules.app
 https://lovable.dev/build/ios-app-builder
+https://lovable.dev/pricing
 https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans
 https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans/pricing-faq
 https://manual.bubble.io/account-and-marketplace/application-and-data-ownership/exporting-your-bubble-app
@@ -820,10 +849,12 @@ https://soldoutentertainment.com
 https://status.hercules.app
 https://support.airtable.com/articles/1636857517-how-airtable-collaborators-impact-billing
 https://support.airtable.com/articles/2277136852-airtable-plans-overview
+https://support.airtable.com/articles/3345708696-data-residency-at-airtable
 https://support.airtable.com/articles/3669392397-getting-started-with-airtable-automations
 https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views
 https://support.airtable.com/articles/5415076460-using-airtable-portals-for-external-collaborators
 https://support.airtable.com/articles/7403739720-creating-and-managing-airtable-bases
+https://support.airtable.com/articles/7686352643-airtable-sync-integration-google-calendar
 https://support.airtable.com/articles/9412806945-importing-third-party-data-into-airtable
 https://support.procore.com/procore-learning-paths/general-contractor/subcontractor/permissions
 https://survey.stackoverflow.co/2025/ai
@@ -837,6 +868,7 @@ https://survey.stackoverflow.co/2026/ai/data/ai-trust
 https://survey.stackoverflow.co/2026/technology/data
 https://survey.stackoverflow.co/2026/technology/data/build-tool
 https://techcrunch.com/2023/08/29/amazon-fig-command-line-terminal-generative-ai
+https://technologyadvice.com/blog/sales/total-cost-ownership-crm-marketing-automation
 https://tei.forrester.com/go/microsoft/AzureIntegration
 https://tei.forrester.com/go/microsoft/powerautomatetei/index.html
 https://theicecreamhut.com
@@ -852,6 +884,11 @@ https://v2.support.procore.com/faq-which-erp-integrations-are-supported-by-proco
 https://web.archive.org/web/20230830172015/https://fig.io
 https://webmaster.yandex.com
 https://www.activecampaign.com/pricing
+https://www.acumatica.com/blog/erp-pricing-per-user-vs-consumption
+https://www.acumatica.com/cloud-erp-software/financial-management
+https://www.acumatica.com/cloud-erp-software/inventory-management
+https://www.acumatica.com/cloud-erp-software/order-management-software
+https://www.acumatica.com/pricing
 https://www.adr.org
 https://www.agc.org/sites/default/files/users/user21902/2025%20Construction%20Hiring%20and%20Business%20Outlook%20Report.pdf
 https://www.aikido.dev/reports/2026-state-of-ai-in-security-development
@@ -867,6 +904,7 @@ https://www.bls.gov/emp/skills/computers-and-information-technology.htm
 https://www.bls.gov/emp/tables/fastest-declining-occupations.htm
 https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm
 https://www.breathehr.com/en-gb/blog/topic/business-process/are-spreadsheets-a-good-tool-for-small-businesses-in-2025
+https://www.caspio.com/blog/best-custom-crm-platforms-in-2026
 https://www.cfoconnect.eu/resources/reports/top-cfo-tools-report-2025-download-the-report
 https://www.cio.com/article/196159/how-to-harness-the-promise-of-citizen-developers.html
 https://www.cognitivemarketresearch.com/back-office-automation-market-report
@@ -1063,6 +1101,10 @@ https://www.mordorintelligence.com/industry-reports/freelance-platforms-market
 https://www.mordorintelligence.com/industry-reports/north-america-enterprise-resource-planning-market
 https://www.mordorintelligence.com/industry-reports/software-development-market
 https://www.mordorintelligence.com/industry-reports/software-development-outsourcing-market
+https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/product_management/inventory_valuation/inventory_valuation_config.html
+https://www.odoo.com/documentation/20.0/applications/sales/sales/products_prices/returns.html
+https://www.odoo.com/documentation/20.0/applications/sales/sales/sales_quotations.html
+https://www.odoo.com/pricing
 https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pmi-pulse-of-the-profession-2024-report.pdf
 https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pulse/pulse-of-the-profession-2017.pdf
 https://www.pmi.org/about/press-media/2026/pulse-why-complex-projects-fail-best-practices-are-not-enough-system-thinking
@@ -1083,6 +1125,7 @@ https://www.pwc.com.br/pt/estudos/setores-atividades/financeiro/2024/PwC-2024-Fi
 https://www.pwc.com/us/en/leadership-center/library/election-insights-2024-cfo.html
 https://www.rtinsights.com/why-legacy-data-stacks-are-failing-in-the-age-of-ai
 https://www.salary.com/research/salary/hiring/freelance-web-developer-salary
+https://www.salesforce.com/blog/build-vs-buy-crm
 https://www.salesforce.com/in/news/stories/connectivity-report-announcement-2026
 https://www.samsara.com/legal/platform-terms-of-service
 https://www.samsara.com/products/telematics
@@ -1090,6 +1133,7 @@ https://www.sec.gov/Archives/edgar/data/1627475/000162747526000012/upwk-20251231
 https://www.sec.gov/Archives/edgar/data/1762301/000117891326000858/zk2634486.htm
 https://www.shrm.org/in/executive-network/insights/state-of-ai-hr-2026-5-critical-insights-chros
 https://www.smb-gr.com/wp-content/uploads/2022/07/2022_SMB_Financial-Mgt-Survey-Ebook__FINAL.pdf
+https://www.softr.io/pricing
 https://www.thehackettgroup.com/the-hackett-group-digital-world-class-finance-teams-operate-at-45-lower-cost-and-deliver-faster-smarter-insights
 https://www.timeetc.com/resources/how-to-achieve-more/the-big-price-of-small-tasks-how-entrepreneurs-may-be-unwittingly-keeping-their-businesses-small
 https://www.twilio.com/docs/messaging/api/message-resource
