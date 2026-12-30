@@ -554,6 +554,7 @@ https://hercules.app/docs/ai/chat-connectors
 https://hercules.app/docs/ai/how-it-works
 https://hercules.app/docs/ai/improve-accuracy
 https://hercules.app/docs/ai/mcp
+https://hercules.app/docs/ai/memory
 https://hercules.app/docs/ai/multi-agent
 https://hercules.app/docs/ai/skills
 https://hercules.app/docs/apps/ai-gateway
@@ -788,6 +789,7 @@ https://hercules.app/saas-data-breach-statistics
 https://hercules.app/safety-management-software
 https://hercules.app/samsara-alternatives-fleet-dispatch-maintenance
 https://hercules.app/samsara-pricing-fleet-management-costs
+https://hercules.app/security
 https://hercules.app/self-storage-software
 https://hercules.app/servicetitan-alternatives
 https://hercules.app/signup
