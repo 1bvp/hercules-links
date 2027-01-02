@@ -4,6 +4,7 @@ http://www.allaboutcookies.org
 https://2factor.in/CP
 https://4439340.fs1.hubspotusercontent-na1.net/hubfs/4439340/Reports/ERP%20Report/2025-ERP-Report-Panorama-Consulting.pdf
 https://4439340.fs1.hubspotusercontent-na1.net/hubfs/4439340/Reports/ERP%20Report/2026-erp-report-panorama-consulting-group.pdf
+https://7linternational.com/blog/build-vs-buy-custom-software-vs-saas-vs-erp-customization
 https://acarp-edu.org/accounts-payable-automation-trends-2025
 https://advocacy.sba.gov/2025/09/24/new-advocacy-article-highlights-small-businesses-closing-the-ai-adoption-gap
 https://airtable.com/pricing
@@ -58,6 +59,7 @@ https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-d
 https://clutch.co/developers/pricing
 https://clutch.co/directory/mobile-application-developers/pricing
 https://color-converter.onhercules.app
+https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/sap-s-4hana-extensibility-options-for-clean-core-journey/ba-p/13568992
 https://console.cloud.google.com
 https://console.cloud.google.com/iam-admin/serviceaccounts
 https://console.firebase.google.com
@@ -115,6 +117,7 @@ https://docs.lovable.dev/features/workspace
 https://docs.lovable.dev/integrations/google-workspace
 https://docs.lovable.dev/integrations/microsoft
 https://docs.lovable.dev/integrations/supabase
+https://docs.lovable.dev/introduction/credits-and-usage
 https://docs.lovable.dev/introduction/subscription-plans
 https://docs.lovable.dev/introduction/support-policy
 https://docs.lovable.dev/introduction/welcome
@@ -131,8 +134,11 @@ https://docs.retool.com/build/apps/guides/configuration
 https://docs.retool.com/data-sources
 https://docs.retool.com/data-sources/guides/integrations/api
 https://docs.retool.com/data-sources/guides/managed-services/retool-database
+https://docs.retool.com/education/coe/well-architected/operations
 https://docs.retool.com/mobile/guides/offline-functionality/offline-mode
 https://docs.retool.com/permissions
+https://docs.retool.com/permissions/quickstart
+https://docs.retool.com/queries/concepts/javascript
 https://docs.retool.com/workflows/concepts/limits
 https://docs.softr.io/add-and-manage-users/single-sign-on-overview
 https://docs.softr.io/admin/plans-and-billing
@@ -927,6 +933,7 @@ https://hercules.app/vendor-management-software
 https://hercules.app/what-is-a-warehouse-management-system
 https://hercules.app/workflow-automation-statistics-small-businesses
 https://hercules.discourse.group
+https://hs.panorama-consulting.com/hubfs/Reports/ERP%20Report/2025-ERP-Report-Panorama-Consulting.pdf
 https://ieeexplore.ieee.org/document/11121676
 https://imjomat.onhercules.app
 https://info.flexera.com/CM-REPORT-State-of-the-Cloud
@@ -945,6 +952,7 @@ https://learn.microsoft.com/en-us/dynamics365/business-central/design-details-wa
 https://learn.microsoft.com/en-us/dynamics365/business-central/finance
 https://learn.microsoft.com/en-us/dynamics365/business-central/inventory-how-count-inventory-with-documents
 https://learn.microsoft.com/en-us/dynamics365/business-central/sales-manage-sales
+https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/extend-your-solution-scenarios
 https://learn.microsoft.com/en-us/dynamics365/supply-chain/production-control/tracked-components
 https://learn.microsoft.com/en-us/microsoft-copilot-studio/apps-experience/apps-overview
 https://learn.microsoft.com/en-us/power-apps/developer/code-apps/overview
@@ -969,6 +977,7 @@ https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-pla
 https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans/pricing-faq
 https://manual.bubble.io/account-and-marketplace/application-and-data-ownership/exporting-your-bubble-app
 https://manual.bubble.io/help-guides/data/the-database/protecting-data-with-privacy-rules
+https://manual.bubble.io/help-guides/maintaining-an-application/version-control
 https://manual.bubble.io/help-guides/optimizing-an-application/hosting-and-scaling/how-bubble-hosting-works
 https://market.us/report/software-development-outsourcing-market
 https://martijnhols.nl/blog/everything-about-google-translate-crashing-react
@@ -982,6 +991,7 @@ https://mymortuarycooler.com
 https://newly.app/compare/softr-alternatives
 https://news.linkedin.com/en-us/2026/LinkedIn-Research-Talent-2026
 https://newsletter.iimbaa.com/vibe-coding-promises-and-perils
+https://o365hq.com/services/quickbooks-online-microsoft-365-integration
 https://openrouter.ai/blog/insights
 https://optout.aboutads.info/?c=2&amp;lang=EN
 https://optout.aboutads.info/?c=2&lang=EN
@@ -1150,6 +1160,7 @@ https://www.ghostery.com
 https://www.glideapps.com
 https://www.glideapps.com/blog/no-code-quickbooks-integration
 https://www.glideapps.com/classic/pricing
+https://www.glideapps.com/docs/automation/integrations/xero
 https://www.glideapps.com/docs/classic/essentials/security-and-user-data/roles
 https://www.glideapps.com/docs/classic/reference/account/usage
 https://www.glideapps.com/docs/essentials/data-sources/big-tables
@@ -1375,6 +1386,7 @@ https://www.youtube.com/watch?v=OyCvo0HoZZ8
 https://www.youtube.com/watch?v=QXXuCWBVPss
 https://www.youtube.com/watch?v=RNTPCvhhuW0
 https://www.youtube.com/watch?v=ST_NmrBl6rM
+https://www.youtube.com/watch?v=cDohc7GZRHQ
 https://www.youtube.com/watch?v=cEICmhsV6G8
 https://www.youtube.com/watch?v=cK7oabO7tf4
 https://www.youtube.com/watch?v=kqX32pI0gK4
